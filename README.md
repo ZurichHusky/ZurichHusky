@@ -1,16 +1,24 @@
-## Hi there 👋
+# Howdy, I'm ZurichHusky
 
-<!--
-**ZurichHusky/ZurichHusky** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Enjoy the process. Computer science student.
 
-Here are some ideas to get you started:
+I'm a computer science student. Always be shipping.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## About me
+
+- 🌱 Learning Bulgarian and Serbian
+- 💬 Ask me about distributed systems
+- 🎯 Interested in databases and CSS
+
+## Toolbox
+
+- TypeScript
+- JavaScript & React
+- R
+- JavaScript & Node.js
+- C
+- Python & pandas
+
+## Spoken languages
+
+- Speaks Ukrainian & Japanese
